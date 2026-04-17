@@ -73,7 +73,7 @@ export default function ChatWidget({ slug, defaultOpen = false }) {
         <button
           data-testid="chat-widget-launcher"
           onClick={() => setOpen(true)}
-          className="fixed bottom-6 right-6 h-14 w-14 rounded-full bg-[#0369A1] hover:bg-[#0284C7] text-white shadow-xl flex items-center justify-center transition-transform hover:scale-105"
+          className="fixed bottom-6 right-6 h-14 w-14 rounded-full bg-[#0369A1] hover:bg-[#0284C7] text-white shadow-xl flex items-center justify-center transition-transform hover:scale-105 z-[9999]"
           aria-label="Open chat"
         >
           <MessageCircle className="h-6 w-6" />
@@ -82,7 +82,7 @@ export default function ChatWidget({ slug, defaultOpen = false }) {
       {open && (
         <div
           data-testid="chat-widget-window"
-          className="fixed bottom-6 right-6 w-[360px] max-w-[94vw] h-[560px] max-h-[82vh] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden"
+          className="fixed bottom-6 right-6 w-[360px] max-w-[94vw] h-[560px] max-h-[82vh] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden z-[9999]"
         >
           <div className="bg-[#0369A1] px-4 py-3 text-white flex items-center justify-between">
             <div className="flex items-center gap-3 min-w-0">
