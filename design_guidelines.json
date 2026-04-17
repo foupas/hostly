@@ -1,0 +1,190 @@
+{
+  "theme": "light",
+  "archetype": "Organic & Earthy (Hospitality SaaS Variant)",
+  "domain": "Hospitality Admin Platform",
+  "design_philosophy": {
+    "core_principles": [
+      "Professional and calm SaaS interface, not a flashy marketing site.",
+      "Clear visual hierarchy optimized for operators and admins.",
+      "Muted, sophisticated colors with a Mediterranean blue/teal accent for trust."
+    ],
+    "mood": "Premium, efficient, calm, organized"
+  },
+  "colors": {
+    "background": {
+      "page": "#F8F9FA",
+      "surface": "#FFFFFF",
+      "surface_hover": "#F1F5F9",
+      "surface_active": "#E2E8F0"
+    },
+    "primary": {
+      "DEFAULT": "#0369A1",
+      "foreground": "#FFFFFF",
+      "hover": "#0284C7",
+      "muted": "#E0F2FE",
+      "muted_foreground": "#0369A1"
+    },
+    "secondary": {
+      "DEFAULT": "#0F766E",
+      "foreground": "#FFFFFF",
+      "hover": "#0D9488",
+      "muted": "#CCFBF1",
+      "muted_foreground": "#0F766E"
+    },
+    "text": {
+      "heading": "#0F172A",
+      "body": "#334155",
+      "muted": "#64748B"
+    },
+    "border": {
+      "default": "#E2E8F0",
+      "light": "#F1F5F9",
+      "strong": "#CBD5E1"
+    },
+    "status": {
+      "success": {
+        "bg": "#DCFCE7",
+        "text": "#166534"
+      },
+      "warning": {
+        "bg": "#FEF3C7",
+        "text": "#92400E"
+      },
+      "error": {
+        "bg": "#FEE2E2",
+        "text": "#991B1B"
+      },
+      "info": {
+        "bg": "#DBEAFE",
+        "text": "#1E40AF"
+      }
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Manrope, sans-serif",
+      "body": "Figtree, sans-serif",
+      "mono": "IBM Plex Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-3xl font-bold tracking-tight text-slate-900",
+      "h2": "text-2xl font-bold tracking-tight text-slate-900",
+      "h3": "text-xl font-semibold tracking-tight text-slate-800",
+      "h4": "text-lg font-semibold text-slate-800",
+      "body": "text-base text-slate-700 leading-relaxed",
+      "small": "text-sm text-slate-500",
+      "tiny": "text-xs font-medium text-slate-400 uppercase tracking-wider"
+    },
+    "packages_required": [
+      "@fontsource/manrope",
+      "@fontsource/figtree",
+      "@fontsource/ibm-plex-mono"
+    ]
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing Philosophy - Avoid dense clutter; use 2x standard padding for high-end feel.",
+    "containers": {
+      "page": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8",
+      "card": "p-6 sm:p-8",
+      "widget": "p-4"
+    },
+    "gaps": {
+      "form": "gap-6",
+      "grid": "gap-8",
+      "tight": "gap-4"
+    },
+    "radii": {
+      "card": "rounded-2xl",
+      "button": "rounded-lg",
+      "input": "rounded-lg",
+      "widget": "rounded-2xl",
+      "message_bubble": "rounded-2xl"
+    }
+  },
+  "components_styles": {
+    "buttons": {
+      "primary": "bg-[#0369A1] text-white hover:bg-[#0284C7] shadow-sm transition-all",
+      "secondary": "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition-all",
+      "ghost": "bg-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition-all"
+    },
+    "cards": {
+      "default": "bg-white rounded-2xl border border-slate-200 shadow-[0_2px_10px_rgba(0,0,0,0.02)] transition-shadow hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)]",
+      "interactive": "cursor-pointer hover:-translate-y-0.5 transition-all"
+    },
+    "inputs": {
+      "default": "bg-white border-slate-200 rounded-lg focus:ring-2 focus:ring-[#0369A1]/20 focus:border-[#0369A1] transition-all"
+    },
+    "tables": {
+      "header": "bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-500 uppercase tracking-wider",
+      "row": "border-b border-slate-100 hover:bg-slate-50/50 transition-colors"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "stroke_width": 1.5,
+      "size": {
+        "small": "w-4 h-4",
+        "default": "w-5 h-5",
+        "large": "w-6 h-6"
+      }
+    }
+  },
+  "layouts": {
+    "dashboard": {
+      "structure": "Sidebar (w-64, fixed, border-r) + Top Navbar (h-16, sticky, border-b) + Main Content Area",
+      "grid_pattern": "Control Room Grid Mode B: grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "sidebar": "bg-white border-r border-slate-200",
+      "topbar": "bg-white/80 backdrop-blur-md border-b border-slate-200"
+    },
+    "onboarding_wizard": {
+      "structure": "Centered focus layout, max-w-2xl mx-auto. Steps indicator at the top.",
+      "card": "bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl shadow-slate-200/50",
+      "background": "bg-slate-50 min-h-screen flex flex-col items-center py-12"
+    },
+    "conversations_inbox": {
+      "structure": "Three-pane layout: Sidebar (Conversations List, w-80) + Main (Chat Thread, flex-1) + Right Sidebar (Guest/Lead Info, w-80)",
+      "message_bubbles": {
+        "ai_agent": "bg-slate-100 text-slate-900 rounded-br-sm",
+        "guest": "bg-[#0369A1] text-white rounded-bl-sm",
+        "human_agent": "bg-[#0F766E] text-white rounded-br-sm"
+      }
+    },
+    "chat_widget": {
+      "structure": "Fixed bottom-right corner, collapsible card.",
+      "launcher": "bg-[#0369A1] text-white shadow-lg hover:scale-105 transition-transform",
+      "window": "w-80 sm:w-96 h-[500px] max-h-[80vh] bg-white rounded-2xl shadow-2xl border border-slate-100 flex flex-col overflow-hidden",
+      "header": "bg-[#0369A1] p-4 text-white flex items-center justify-between"
+    }
+  },
+  "media": {
+    "logos": {
+      "main_brand": "https://static.prod-images.emergentagent.com/jobs/a15ee27e-464b-4343-bd1e-a12876c8cfd5/images/c7d8bbee7fdcf47ef45843e96320d8a15b7d94c75d8b84d92218aba735378b54.png"
+    },
+    "backgrounds": {
+      "auth_login": "https://static.prod-images.emergentagent.com/jobs/a15ee27e-464b-4343-bd1e-a12876c8cfd5/images/57007a14ad750e2ff9528f75b3aafeca9c680496f513aeb0c6b189f0a6392f6d.png"
+    },
+    "placeholders": {
+      "property_villa": "https://images.unsplash.com/photo-1622015663319-e97e697503ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjB2aWxsYSUyMGV4dGVyaW9yfGVufDB8fHx8MTc3NjQyMjMyM3ww&ixlib=rb-4.1.0&q=85",
+      "property_boutique": "https://images.unsplash.com/photo-1649731000184-7ced04998f44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxib3V0aXF1ZSUyMGhvdGVsJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc2NDIyMzIzfDA&ixlib=rb-4.1.0&q=85",
+      "user_avatar_1": "https://images.unsplash.com/photo-1744956581253-abfd023141b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzY0MjE3NDV8MA&ixlib=rb-4.1.0&q=85",
+      "user_avatar_2": "https://images.pexels.com/photos/36053652/pexels-photo-36053652.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "animation_and_motion": {
+    "hover_states": "translate-y-[-2px] shadow-md transition-all duration-200 ease-out",
+    "page_transitions": "opacity-0 to opacity-100 with slight y-axis translation (framer-motion)",
+    "chat_messages": "Scale-in and slide-up from bottom with slight spring effect"
+  },
+  "testing": {
+    "required_attributes": [
+      "data-testid on all primary buttons, navigation items, inputs, and state toggles."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use Shadcn components extensively for forms, select, dialogs, tabs, and tables.",
+    "Do NOT build the date picker or dropdowns from scratch. Customize Shadcn styles.",
+    "Ensure the layout is robust for multi-tenant switching (add a tenant switcher dropdown in the sidebar/topbar).",
+    "The 'conversations_inbox' should look like an email/chat client combo (Slack or Front style), optimized for reading and switching between human/AI modes.",
+    "Make sure the chat widget is a completely isolated component that can be rendered independently via a tiny script tag wrapper eventually.",
+    "Strictly follow the color palette provided here to maintain the premium hospitality feel, avoiding default Vercel or raw Tailwind aesthetics."
+  ]
+}
