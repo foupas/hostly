@@ -52,17 +52,17 @@ export default function Landing() {
             </Link>
           </div>
           <div className="mt-6 text-xs text-slate-500">
-            Seeded demo login: <code className="px-1.5 py-0.5 bg-slate-100 rounded text-[11px]">admin@hospitality.app</code> /
-            <code className="px-1.5 py-0.5 bg-slate-100 rounded ml-1 text-[11px]">admin123</code>
+            Try the seeded demo workspace from the{" "}
+            <Link to="/login" className="text-[#0369A1] hover:underline font-medium">login page</Link>.
           </div>
         </div>
         <div className="relative">
-          <div className="rounded-2xl border border-slate-200 bg-white shadow-soft p-6">
+          <div className="rounded-2xl border border-slate-200 bg-white shadow-soft p-6" aria-hidden="true">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center gap-2">
-                <div className="h-8 w-8 rounded-full bg-[#0369A1] text-white flex items-center justify-center text-sm font-semibold">A</div>
+                <div className="h-8 w-8 rounded-full bg-[#0369A1] text-white flex items-center justify-center text-sm font-semibold">★</div>
                 <div>
-                  <div className="text-sm font-semibold">Villa Aurora</div>
+                  <div className="text-sm font-semibold">Your property</div>
                   <div className="text-[11px] text-slate-400">AI Assistant · online</div>
                 </div>
               </div>
@@ -70,21 +70,21 @@ export default function Landing() {
             </div>
             <div className="pt-4 space-y-2">
               <div className="flex justify-end">
+                <div className="bubble-guest rounded-2xl rounded-br-sm px-3.5 py-2 text-sm max-w-[80%]">Hi! I have a question about the property.</div>
+              </div>
+              <div className="flex justify-start">
+                <div className="bubble-ai rounded-2xl rounded-bl-sm px-3.5 py-2 text-sm max-w-[80%]">Of course — I can help with check-in, amenities, house rules and booking inquiries.</div>
+              </div>
+              <div className="flex justify-end">
                 <div className="bubble-guest rounded-2xl rounded-br-sm px-3.5 py-2 text-sm max-w-[80%]">What time is check-in?</div>
               </div>
               <div className="flex justify-start">
-                <div className="bubble-ai rounded-2xl rounded-bl-sm px-3.5 py-2 text-sm max-w-[80%]">Check-in is from 16:00. Self check-in via smart lock anytime after.</div>
-              </div>
-              <div className="flex justify-end">
-                <div className="bubble-guest rounded-2xl rounded-br-sm px-3.5 py-2 text-sm max-w-[80%]">Are pets allowed?</div>
-              </div>
-              <div className="flex justify-start">
-                <div className="bubble-ai rounded-2xl rounded-bl-sm px-3.5 py-2 text-sm max-w-[80%]">Small pets are allowed on request (one-time cleaning fee).</div>
+                <div className="bubble-ai rounded-2xl rounded-bl-sm px-3.5 py-2 text-sm max-w-[80%]">Your check-in time is configured in the admin panel. The AI always answers from your own property data.</div>
               </div>
             </div>
           </div>
           <div className="absolute -bottom-3 -right-3 rounded-xl bg-[#0F766E] text-white px-3 py-2 text-xs shadow-lg">
-            Answered in 1.4s · en / it / fr / de
+            Per-property knowledge · multilingual
           </div>
         </div>
       </section>

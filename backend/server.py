@@ -415,6 +415,7 @@ async def widget_property(slug: str):
         "type": prop.get("type"),
         "short_description": prop.get("short_description", ""),
         "logo_url": prop.get("logo_url", ""),
+        "widget_greeting": prop.get("widget_greeting", ""),
         "paused": (prop.get("ai") or {}).get("paused", False),
         "supported_languages": (prop.get("ai") or {}).get("supported_languages", ["en"]),
         "default_language": (prop.get("ai") or {}).get("default_language", "en"),

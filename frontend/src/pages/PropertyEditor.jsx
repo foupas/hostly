@@ -264,6 +264,7 @@ function AITab({ p, save }) {
     default_language: p.ai?.default_language || "en",
     escalation_keywords: (p.ai?.escalation_keywords || []).join(", "),
   });
+  const [greeting, setGreeting] = useState(p.widget_greeting || "");
 
   function toggleLang(code) {
     setAi((prev) => ({
@@ -317,8 +318,18 @@ function AITab({ p, save }) {
 
       <Field label="Escalation keywords (comma-separated)"><Input value={ai.escalation_keywords} onChange={(e) => setAi({...ai, escalation_keywords: e.target.value})} placeholder="refund, complaint, urgent" /></Field>
 
+      <Field label="Chat widget greeting (optional)">
+        <Textarea
+          data-testid="ai-widget-greeting"
+          rows={2}
+          value={greeting}
+          onChange={(e) => setGreeting(e.target.value)}
+          placeholder="Leave empty to use the default greeting generated from your property name."
+        />
+      </Field>
+
       <div className="flex justify-end">
-        <Button data-testid="ai-save" onClick={() => save({ ai: { ...ai, escalation_keywords: ai.escalation_keywords.split(",").map(s => s.trim()).filter(Boolean) } })} className="bg-[#0369A1] hover:bg-[#0284C7] text-white"><Save className="h-4 w-4 mr-1.5" /> Save</Button>
+        <Button data-testid="ai-save" onClick={() => save({ widget_greeting: greeting, ai: { ...ai, escalation_keywords: ai.escalation_keywords.split(",").map(s => s.trim()).filter(Boolean) } })} className="bg-[#0369A1] hover:bg-[#0284C7] text-white"><Save className="h-4 w-4 mr-1.5" /> Save</Button>
       </div>
     </Section>
   );

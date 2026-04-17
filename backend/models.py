@@ -103,6 +103,7 @@ class Property(BaseModel):
     amenities: List[str] = Field(default_factory=list)
     nearby: List[Dict[str, str]] = Field(default_factory=list)  # {name, distance}
     transfers: str = ""
+    widget_greeting: str = ""
     ai: AIBehavior = Field(default_factory=AIBehavior)
     status: str = "draft"  # draft | published
     wizard_step: int = 0
@@ -124,6 +125,7 @@ class PropertyPatch(BaseModel):
     amenities: Optional[List[str]] = None
     nearby: Optional[List[Dict[str, str]]] = None
     transfers: Optional[str] = None
+    widget_greeting: Optional[str] = None
     ai: Optional[AIBehavior] = None
     status: Optional[str] = None
     wizard_step: Optional[int] = None

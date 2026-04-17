@@ -15,15 +15,14 @@ export default function ChatWidget({ slug, defaultOpen = false }) {
   const [sending, setSending] = useState(false);
   const scrollRef = useRef(null);
 
-  useEffect(() => {
+    useEffect(() => {
     if (!slug) return;
     api.get(`/widget/property/${slug}`, { withCredentials: false })
       .then(({ data }) => {
         setProperty(data);
-        setMessages([{
-          sender: "ai",
-          text: `Hi! I'm the ${data.name} virtual assistant. How can I help you today?`,
-        }]);
+        const greeting = (data.widget_greeting && data.widget_greeting.trim())
+          || `Hi! I'm the ${data.name} virtual assistant. How can I help you today?`;
+        setMessages([{ sender: "ai", text: greeting }]);
       })
       .catch(() => setProperty(null));
   }, [slug]);
